@@ -2,7 +2,7 @@
 
 ## Setting up the shared volumes and daemon
 
-Effectively we want a "multi-user" setup, where the `nix daemon` runs in a systemd container (Podman quadlet), and is triggered by something or other in other containers
+Effectively we want a "multi-user" setup, where the `nix daemon` runs in a systemd container (Podman quadlet), and is triggered by Nix invocations in other containers
 
 To build the image for the daemon quadlet:
 
