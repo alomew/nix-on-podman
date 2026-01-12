@@ -1,0 +1,12 @@
+[Unit]
+Description = Nix Daemon
+
+[Container]
+Image = localhost/ubuntu-determinate-nix:latest
+ContainerName = nix-daemon
+Volume = nix-store.volume:/nix:z
+PodmanArgs = --privileged
+Network = host
+
+[Install]
+WantedBy = multi-user.target default.target

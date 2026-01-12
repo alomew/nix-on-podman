@@ -1,0 +1,7 @@
+[Unit]
+Description = Nix store data volume
+
+[Service]
+RemainAfterExit = yes
+
+[Volume]

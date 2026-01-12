@@ -1,0 +1,9 @@
+FROM ubuntu:latest
+RUN apt update -y
+RUN apt install curl -y
+RUN curl --proto '=https' --tlsv1.2 -sSf -L https://install.determinate.systems/nix | sh -s -- install linux \
+  --extra-conf "sandbox = false" \
+  --init none \
+  --no-confirm
+RUN "." "/nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh"
+ENTRYPOINT [ "/root/.nix-profile/bin/nix-daemon" ]
