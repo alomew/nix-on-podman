@@ -27,3 +27,7 @@ distrobox assemble create
 popd
 ```
 Copy `nix.sh` to `.bashrc.d/nix.sh`
+
+## Notes
+
+If this ever gets really slow, we should look into build users, see https://nix.dev/manual/nix/2.25/installation/multi-user
